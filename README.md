@@ -1,116 +1,192 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:101B35,100:075985&height=220&section=header&text=TUSHAR%20SRIVASTAVA&fontSize=44&fontColor=E2E8F0&fontAlignY=38&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20COMPUTER%20SCIENCE&descSize=14&descColor=67E8F9&descAlignY=58" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:070B16,50:101D35,100:123B55&height=220&section=header&text=TUSHAR%20SRIVASTAVA&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%26%20MACHINE%20LEARNING&descSize=13&descColor=67E8F9&descAlignY=60" />
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1200&color=67E8F9&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Multilingual+AI+Applications;Exploring+Generative+AI+%26+LLMs;Learning+Retrieval-Augmented+Generation" />
 
 <br/><br/>
 
 <a href="https://frabjous-puppy-990ad9.netlify.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-67E8F9?style=for-the-badge&logo=googlechrome&logoColor=020617" />
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-67E8F9?style=for-the-badge&logo=googlechrome&logoColor=07111F" />
 </a>
 <a href="https://github.com/T-U-S-H-A-R">
-<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/GITHUB-View%20Profile-161B22?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## `01` — ABOUT ME
-
-<img align="right" width="115" src="https://skillicons.dev/icons?i=python,java,git" />
+## 01. ABOUT ME
 
 I'm **Tushar Srivastava**, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-My interests revolve around building intelligent applications, exploring modern AI technologies, and understanding how language models can solve real-world problems.
+I am interested in developing practical applications and exploring how AI technologies can solve real-world problems.
 
-- Artificial Intelligence & Machine Learning
-- Generative AI and Large Language Models
-- Multilingual AI Storytelling
-- Retrieval-Augmented Generation (RAG)
-- Natural Language Processing
-
-<br clear="right"/>
-
----
-
-## `02` — TECHNOLOGY & INTERESTS
-
-**Programming Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,cpp" />
-</p>
-
-**AI & Machine Learning**
-
-<p>
-<img src="https://img.shields.io/badge/GENERATIVE_AI-111827?style=for-the-badge&logoColor=67E8F9" />
-<img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NLP-111827?style=for-the-badge" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
-</p>
+- Exploring Artificial Intelligence and Machine Learning.
+- Building multilingual AI storytelling applications.
+- Learning Generative AI and Large Language Models.
+- Exploring Retrieval-Augmented Generation (RAG).
+- Interested in Natural Language Processing and intelligent applications.
+- Continuously learning, experimenting, and improving my technical skills.
 
 ---
 
-## `03` — MULTILINGUAL AI STORYTELLING
+## 02. AREAS OF INTEREST
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-101827?style=for-the-badge&logoColor=67E8F9" />
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-101827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GENERATIVE%20AI-101827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LARGE%20LANGUAGE%20MODELS-101827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-101827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-101827?style=for-the-badge" />
+
+</div>
+
+---
+
+## 03. MULTILINGUAL AI STORYTELLING
 
 Exploring AI-powered storytelling across seven languages.
 
 <div align="center">
 
-| LANGUAGE | LANGUAGE |
-|:---:|:---:|
-| 🇨🇳 Chinese | 🇰🇷 Korean |
-| 🇮🇹 Italian | 🇩🇪 German |
-| 🇷🇺 Russian | 🇯🇵 Japanese |
-| 🇮🇳 Hindi | |
+| Language | Language | Language |
+|:---:|:---:|:---:|
+| Chinese | Korean | Japanese |
+| Italian | German | Russian |
+| Hindi | | |
 
 </div>
 
-Focused on combining multilingual capabilities with AI-driven creative applications.
+My interest is in combining multilingual capabilities with AI-driven creative applications.
 
 ---
 
-## `04` — FEATURED PROJECTS
+## 04. FEATURED PROJECTS
+
+A selection of projects showcasing my work and technical interests.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. Multilingual LLM RAG Platform
+
+An AI platform exploring Large Language Models, Retrieval-Augmented Generation, document retrieval, and multilingual capabilities.
+
+**Focus Areas**
+
+- Generative AI
+- LLMs
+- RAG
+- Django
+- Multilingual AI
+
+<a href="https://github.com/T-U-S-H-A-R/Multilingual-LLM-RAG-Platform">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-67E8F9?style=for-the-badge&logo=github&logoColor=07111F" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02. Python AI Assistant
+
+A Python-based assistant project focused on voice commands, automation, and face detection.
+
+**Focus Areas**
+
+- Python
+- Voice interaction
+- Automation
+- Face detection
+
+<a href="https://github.com/T-U-S-H-A-R/PYTHON">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-67E8F9?style=for-the-badge&logo=github&logoColor=07111F" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. C++ Machine Learning Project
+
+An educational machine learning project focused on diabetes prediction using health-related features.
+
+**Focus Areas**
+
+- C++
+- Machine Learning
+- Classification
+- Predictive modelling
+
+<a href="https://github.com/T-U-S-H-A-R/C_plus_plus">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-67E8F9?style=for-the-badge&logo=github&logoColor=07111F" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 04. C Programming
+
+A collection of C programming code and practice work focused on programming fundamentals.
+
+**Focus Areas**
+
+- C Programming
+- Problem Solving
+- Programming Fundamentals
+
+<a href="https://github.com/T-U-S-H-A-R/C">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-67E8F9?style=for-the-badge&logo=github&logoColor=07111F" />
+</a>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<a href="https://github.com/T-U-S-H-A-R/Multilingual-LLM-RAG-Platform">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=T-U-S-H-A-R&repo=Multilingual-LLM-RAG-Platform&theme=github_dark&hide_border=true" />
+<a href="https://github.com/T-U-S-H-A-R?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-1F2937?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
-**01. Multilingual AI Storytelling**
+---
 
-AI-powered storytelling across Chinese, Korean, Italian, German, Russian, Japanese, and Hindi.
+## 05. TECHNICAL SKILLS
 
-**02. Multilingual LLM RAG Platform**
+**Programming Languages**
 
-Exploring document retrieval and context-aware AI responses using Retrieval-Augmented Generation.
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c" />
+</p>
 
-**03. AI & Machine Learning**
+**Tools & Development**
 
-Practical experiments and learning projects in Artificial Intelligence and Machine Learning.
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+</p>
 
-**04. More Projects**
+**AI & Machine Learning Concepts**
 
-Explore my other repositories for additional experiments and development work.
-
-[VIEW ALL REPOSITORIES →](https://github.com/T-U-S-H-A-R?tab=repositories)
+<p>
+<img src="https://img.shields.io/badge/Generative%20AI-111827?style=flat-square&color=111827" />
+<img src="https://img.shields.io/badge/LLMs-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/NLP-111827?style=flat-square" />
+</p>
 
 ---
 
-## `05` — GITHUB ANALYTICS
+## 06. GITHUB ANALYTICS
 
 <div align="center">
 
@@ -130,24 +206,24 @@ Explore my other repositories for additional experiments and development work.
 
 ---
 
-## `06` — CONNECT
+## 07. CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/T-U-S-H-A-R">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
 <a href="https://frabjous-puppy-990ad9.netlify.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" />
+<img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br/><br/>
 
 **LEARN. BUILD. EXPLORE. INNOVATE.**
 
-<sub>Artificial Intelligence is not just an interest — it's a field I'm continuously exploring.</sub>
+<sub>Focused on continuous learning and building meaningful technology through AI.</sub>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,50:101B35,100:050816&height=110&section=footer" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:123B55,50:101D35,100:070B16&height=110&section=footer" />
